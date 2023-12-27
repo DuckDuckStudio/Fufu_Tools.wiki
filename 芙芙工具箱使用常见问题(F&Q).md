@@ -1,3 +1,4 @@
+<!--# 芙芙工具箱使用常见问题(F&Q)-->
 <!-- main -->
 ## 关于主程序
 
@@ -6,7 +7,7 @@ A:<br>
 如果你在打开lite版的主程序时遇到下面的情况，你**可能还未在你的操作系统中安装python**。请**下载最新版的python并配置环境变量`PATH`**。<br>
 ![选择应用打开](https://duckduckstudio.github.io/Fufu_Tools/photos/%E6%9C%AA%E5%AE%89%E8%A3%85python.png)
 相关连接：<br>
-[下载python](https://www.python.org/downloads/)<br>
+> [下载python](https://www.python.org/downloads/)<br>
 
 ### Q：我该如何添加python到系统PATH环境变量
 *Note:此方法同样适用于设置`pip`环境变量*<br>
@@ -46,6 +47,28 @@ A:<br>
 ### Q:运行需要输入路径的小工具时出现错误`系统找不到指定的路径`
 A:<br>
 请**检查你输入的路径是否有误**，如果有误，请修正。如果无误，请尝试`以管理员身份运行`运行小工具。如错误重复出现，请 **[提交Issues](https://github.com/DuckDuckStudio/Fufu_Tools/issues)**。<br>
+
+### Q:我无法运行打包后的小工具
+A:<br>
+请检查你的系统版本：<br>
+=> 如果你的系统版本是**win8及以下**，您将**无法运行**芙芙工具箱。<br>
+*Note:芙芙工具箱已于2023/12/26停止对win10以下版本的系统的支持。*<br>
+
+=> 如果你的系统版本是**win10及以上**，请尝试`以管理员身份运行`运行小工具。如错误重复出现，请 **[提交Issues](https://github.com/DuckDuckStudio/Fufu_Tools/issues)**。<br>
+
+=> 如果是杀毒软件报毒，请关闭杀毒软件后再运行。或者将芙芙工具箱加入信任列表。亦或者下载lite版使用。(lite版目前没出现报毒的问题)<br>
+*Note:杀软报毒有可能是因为芙芙工具箱的部分小工具需要联网导致的误识别。*<br>
+
+=> 如果你使用的不是Windows系统：很抱歉，您暂时无法使用芙芙工具箱(包括lite版)，因为我们暂时还没支持其他系统。请使用Windows系统。<br>
+
+### Q:我该用什么打开后缀名为`.md`的说明文件
+A:<br>
+`.md`后缀的文件是由`Markdown`语法编辑的说明文件。如果你想了解更多关于`Markdown`的东西，请查看：
+
+> [Markdown语法教程](https://markdown.com.cn/basic-syntax/)
+
+这里面也有提供`Markdown`在线编辑与预览功能，你可以将`.md`的说明文件复制进去查看。或者下载一个支持`Markdown`的程序查看(例如`Visual Studio`)。<br>
+当然，你也可以在本项目的`Gitee`或者`Github`仓库查看说明文件。<br>
 
 ## 你有其他问题？
 如果你有其他问题，请 **[提交Issues](https://github.com/DuckDuckStudio/Fufu_Tools/issues)** 或者[联系开发者](https://duckduckstudio.github.io/yazicbs.github.io/)。开发者邮箱：<Yzcbs123@163.com>
