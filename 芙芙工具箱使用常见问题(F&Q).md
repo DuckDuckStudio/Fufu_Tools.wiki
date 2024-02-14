@@ -52,7 +52,7 @@ A:<br>
 A:<br>
 请检查你的系统版本：<br>
 => 如果你的系统版本是**win8及以下**，您将**无法运行**芙芙工具箱。<br>
-*Note:芙芙工具箱已于2023/12/26停止对win10以下版本的系统的支持。*<br>
+*Note:芙芙工具箱打包版已于2023/12/26停止对win10以下版本的系统的支持。*<br>
 
 => 如果你的系统版本是**win10及以上**，请尝试`以管理员身份运行`运行小工具。如错误重复出现，请 **[提交Issues](https://github.com/DuckDuckStudio/Fufu_Tools/issues)**。<br>
 
@@ -70,5 +70,5 @@ A:<br>
 这里面也有提供`Markdown`在线编辑与预览功能，你可以将`.md`的说明文件复制进去查看。或者下载一个支持`Markdown`的程序查看(例如`Visual Studio`)。<br>
 当然，你也可以在本项目的`Gitee`或者`Github`仓库查看说明文件。<br>
 
-## 你有其他问题？
-如果你有其他问题，请 **[提交Issues](https://github.com/DuckDuckStudio/Fufu_Tools/issues)** 或者[联系开发者](https://duckduckstudio.github.io/yazicbs.github.io/)。开发者邮箱：<Yzcbs123@163.com>
+### 返回主页
+=> [点我点我快点我](https://github.com/DuckDuckStudio/Fufu_Tools/wiki/)
